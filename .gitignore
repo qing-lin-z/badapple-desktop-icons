@@ -1,0 +1,28 @@
+# 生成/缓存文件
+frames.bin
+frames.json
+badapple_audio.wav
+badapple_audio.*
+dump.png
+hidden.png
+window.png
+preview_*.png
+gifcheck.png
+small_test.png
+wp_*.png
+wallpaper_layer.png
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# 打包产物
+build/
+dist/
+*.spec
+*.exe
+
+preview.gif
+效果预览.png
